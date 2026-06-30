@@ -1,0 +1,31 @@
+{
+  "candidate_id": "C001",
+  "full_name": "Tanvi Utreja",
+  "email": "tanvi.utreja@gmail.com",
+  "phone": "+91 9876543210",
+  "location": "Noida, India",
+  "headline": "Software Engineer",
+  "years_experience": 2,
+  "skills": [
+    "Python",
+    "Java",
+    "SQL"
+  ],
+  "experience": [
+    {
+      "company": "ABC Technologies",
+      "title": "Software Intern",
+      "start": "2025-01",
+      "end": "2025-06",
+      "summary": "Worked on backend APIs."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Jaypee University of Information Technology",
+      "degree": "B.Tech",
+      "field": "Computer Science",
+      "end_year": 2026
+    }
+  ]
+}

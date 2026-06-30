@@ -1,0 +1,8 @@
+{
+    "candidate_name": "full_name",
+    "primary_email": "emails.0",
+    "primary_phone": "phones.0",
+    "city": "location",
+    "headline": "headline",
+    "confidence": "overall_confidence"
+}
